@@ -52,6 +52,7 @@ ZQL’s Process column allows users to filter visualizations based on trend and 
 Consider the example in Table 5. The first row specifies a visualizations of the soldprice over year for state of NY (f1), the second row assembles the visualizations for soldprice over year for all states (f2), followed by operating (via the Process column) on these two collections to find the top-5 states where the soldprice over year is most different from the state of NY. The third row displays the results of the top-5 states which have the most different trend from state of NY. 
 
 The Process column must be completed following the below syntax.
+
 ⟨ **variable** ⟩<-⟨ **argopt** ⟩_⟨ **axvar** ⟩[ ⟨ **limiter** ⟩ ]⟨ **expr** ⟩
 
 *    **argopt**: Either *argmax* or *argmin*. *argmax* returns the largest expression, *argmin* returns the smallest expression.
