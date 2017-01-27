@@ -1,5 +1,3 @@
-#ZQL
-
 ZQL ("zee-quel") is a visual exploration language. ZQL enables users to operate at a high level on collections of visualizations much like one would operate on relational data with SQL. For example, a user may want to filter out all visualizations with a decreasing trend from a collection, or a user may want to retrieve a collection of visualizations which are most similar to a specific visualization. Regardless of the query, ZQL provides a flexible specification mechanism for users to express the desired patterns of interest using a small number of ZQL lines. Overall, ZQL provides users the ability to compose collections of visualizations, filter them, and sort and compare them in various ways.
 
 ZQL has six columns to support the specification of visualizations. We will describe each of them below.
