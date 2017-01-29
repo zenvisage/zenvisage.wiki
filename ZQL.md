@@ -57,3 +57,44 @@ The Process column must be completed following the below syntax.
 *    **axvar**:  Refers to the axis variables that is being processed. It can be a single axis variable (eg. {z1}), or at times a cross product of two axis varibles (eg. {z1}x{z2}).
 *    **limiter**: Currently supports the number of outputs (eg. k=N, where N is the number of outputs).
 *    **expr**: Either DEuclidean or T. DEuclidean(f1,f2) takes two visualizations f1 and f2 and measures the Euclidean distance between the visualizations. T(f) takes a visualization f and returns an ordered list of values measuring the upwards trends of f. The values are larger if the overall trend is upwards and smaller for downwards trends. 
+
+Examples
+
+### Table 5.
+|**Name**|X|Y|Z|Constraint|Process|
+|:---|:---|:---|:---|:---|:---|
+|f1|x1<-{'year'}|y1<-{'soldprice'}|z1<-'state'.'NY'|||
+Plot how the soldprice of homes changes yearly in the state of New York    
+
+### Table 6.
+|**Name**|X|Y|Z|Constraint|Process|
+|:---|:---|:---|:---|:---|:---|
+|f1|x1<-{'year'}|y1<-{'soldprice'}|z1<-'state'.'CA'|||
+|f2|x1|y1|z1|| v1<-argmin_{z1}[k=7]DEuclidean(f1,f2)|
+|*f3|x1|y1|v1|||
+Find seven states where the yearly trend of soldprice of homes is similar to the state of California using Euclidean distance as the similarity metric
+
+### Table 7.
+|**Name**|X|Y|Z|Constraint|Process|
+|:---|:---|:---|:---|:---|:---|
+|f1|x1<-{'year','month'}|y1<-{'soldprice','listingprice'}|z1<-'state'.'CA'|||
+|f2|x1|y1|z2<-'state'.'NY'||x2,y2<-argmin_{x1,y1}[k=3]DEuclidean(f1,f2)|
+|*f3|x2|y2|state.{'NY','CA'}|||
+Find three X and Y combinations where CA and NY have the most similar trend.
+
+### Table 8.
+|**Name**|X|Y|Z|Constraint|Process|
+|:---|:---|:---|:---|:---|:---|
+|f1|x1<-{'year'}|y1<-{'soldprice'}|z1<-'state'.*|state='NY'||
+|f2|x1|y1|z2<-'city'.*||v1,v2<-argmax_{z1}x{z2}[k=3]DEuclidean(f1,f2)|
+|*f3|x1|y1|v2|||
+Find three cities in the state of NY which have its soldprice over year trend very different from the state’s overall trend.
+
+### Table 9.
+|**Name**|X|Y|Z|Constraint|Process|
+|:---|:---|:---|:---|:---|:---|
+|f1|x1<-{'year'}|y1<-{'soldprice'}|z1<-'state'.*||v1<-argmax_{z1}[k=15]T(f1)|
+|*f2|x1|y1|v1|||
+find 15 states that have an increasing trend of soldprice over year
+
+
