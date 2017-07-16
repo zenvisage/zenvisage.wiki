@@ -1,9 +1,6 @@
+In order to build a Docker container for Zenvisage, you need to first install Docker [here](https://docs.docker.com/engine/installation/). 
 
 #### Running Docker
-Install:
-    
-     https://docs.docker.com/engine/installation/linux/docker-ce/ubuntu/#uninstall-old-versions
- 
 Start Docker daemon (in ubuntu):
      
      sudo service docker start
