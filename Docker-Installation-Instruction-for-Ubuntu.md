@@ -4,8 +4,10 @@ If you have the Dockfile already, you can directly build from the file location 
 Otherwise, you can download the  Dockfile from [here](https://github.com/zenvisage/zenvisage/blob/v2.0/Dockerfile).
 
 Create folder for zenvisage and put the Dockerfile into that folder. 
-     ```mkdir zenvisage```
-     ```mv Dockerfile zenvisage```
+
+     mkdir zenvisage
+     mv Dockerfile zenvisage
+
 
 #### Running Docker
 Start Docker daemon (in ubuntu):
