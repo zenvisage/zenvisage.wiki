@@ -13,7 +13,7 @@ TO BUILD codebase:
      Make sure Dockerfile is in the same folder:
     
           docker build -t zenvisage .
-     This builds the stable release of Zenvisage based on the main branch in Github.
+This builds the stable release of Zenvisage based on the main branch in Github.
 Note the period at the end, i.e. current path, zenvisage is the name of the image, it can be versioned e.g., zenvisage:2.0, etc...
 
 TO RUN:
