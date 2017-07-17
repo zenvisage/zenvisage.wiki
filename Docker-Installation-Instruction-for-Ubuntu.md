@@ -23,7 +23,7 @@ TO BUILD codebase:
     
           docker build -t zenvisage .
 
-     This builds the stable release of zenvisage on the main branch in Github.
+This builds the stable release of zenvisage on the main branch in Github.
 
 Note the period at the end, i.e. current path, zenvisage is the name of the image, it can be versioned e.g., zenvisage:2.0, etc...
 
