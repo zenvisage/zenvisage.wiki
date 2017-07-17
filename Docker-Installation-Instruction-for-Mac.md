@@ -1,5 +1,4 @@
-In order to build a Docker container for Zenvisage, you need to first install Docker [here](https://docs.docker.com/engine/installation/). Make sure you are running the Docker application. 
-<blockquote class="imgur-embed-pub" lang="en" data-id="a/NwPi1"><a href="//imgur.com/NwPi1"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+In order to build a Docker container for Zenvisage, you need to first install Docker [here](https://docs.docker.com/engine/installation/). Make sure you are running the Docker application, as shown [here](http://imgur.com/a/NwPi1).
 
 If you have the Dockfile already, you can directly build from the file location that contains this Dockfile.
 Otherwise, you can download the  Dockfile from [here](https://github.com/zenvisage/zenvisage/blob/v2.0/Dockerfile).
