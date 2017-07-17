@@ -1,6 +1,7 @@
 In order to build a Docker container for Zenvisage, you need to first install Docker [here](https://docs.docker.com/engine/installation/). 
 
 Download Zenvisage 
+
 ```git clone https://github.com/zenvisage/zenvisage.git```
 
 ```git checkout v2.0```
