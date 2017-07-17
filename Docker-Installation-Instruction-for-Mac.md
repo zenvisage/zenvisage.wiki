@@ -3,9 +3,10 @@ In order to build a Docker container for Zenvisage, you need to first install Do
 If you have the Dockfile already, you can directly build from the file location that contains this Dockfile.
 Otherwise, you can download the  Dockfile from [here](https://github.com/zenvisage/zenvisage/blob/v2.0/Dockerfile).
 
-Create a directory for zenvisage and put the Dockerfile into that directory. 
-     ```mkdir zenvisage```
-     ```mv Dockerfile zenvisage```
+Create folder for zenvisage and put the Dockerfile into that folder. 
+
+     mkdir zenvisage
+     mv Dockerfile zenvisage
 
 
 TO BUILD codebase:
