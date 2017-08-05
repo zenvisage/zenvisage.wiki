@@ -2,7 +2,7 @@ To upload a new dataset into Zenvisage, we need a data file and a schema file.
 
 # Data file requirements 
 
-The data file should be in comma-separated format. Each row in the data file consists of x, y, and z values associated with a record, entry or observation in the dataset. In our example, we have a weather dataset which consists of measurements of temperature as a function of time measured in months for each city. Each row in our data file contains one measurement for a city.  
+The data file should be in comma-separated format. Each row in the data file consists of x, y, and z values associated with a record, entry or observation in the dataset. In our example, we have a weather dataset which consists of measurements of temperature as a function of time measured in months for each city. Each row in our data file contains one measurement for a city. You can see examples of data and schema files inside the [``data/``](https://github.com/zenvisage/zenvisage/tree/master/data) directory.
 ```
 location,month,dayofyear,year,temperature
 SANFRAN,1,1,1995,46.7
