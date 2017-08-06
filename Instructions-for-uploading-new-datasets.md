@@ -16,7 +16,7 @@ CHICAGO,12,353,1995,32.7
 
 # Schema file 
 
-The schema file is a metadata dependency used by Zenvisage for specifying the data and axis type of a data column. We can use the file [zvschemautil.py](https://github.com/zenvisage/zenvisage/blob/v2.0/zvschemautil.py) to automatically generate the schema. 
+The schema file is a metadata dependency used by Zenvisage for specifying the data and axis type of a data column. We can use the file [ZVschema.py](https://github.com/zenvisage/zenvisage/blob/v2.0/ZVschema.py) to automatically generate the schema. 
 
 In this Python script, you will need to change line 30-32 to a list of the names of data columns to determine their axis type accordingly. The x values are independent variables, such as time. The y values are measure variables, such as sales or temperature. The y values can include non-time series attributes related to the data such as the product category or population of the city. The z values are identifiers of a data row, such as product or city. In the weather example, you would change the script as such: 
 ```
