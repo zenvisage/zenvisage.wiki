@@ -64,6 +64,7 @@ Examples
 |**Name**|X|Y|Z|Constraint|Process|
 |:---|:---|:---|:---|:---|:---|
 |f1|x1<-{'year'}|y1<-{'soldprice'}|z1<-'state'.'NY'|||
+
 Plot how the soldprice of homes changes yearly in the state of New York    
 
 ### Table 6.
