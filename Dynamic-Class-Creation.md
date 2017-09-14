@@ -40,7 +40,7 @@ Once you have created the groups, you can click on the **i** icon next to the **
 
 <img src="https://imgur.com/lSvyYa5.png" alt="alt text" width="364" height="293">
 
-To use the dynamic classes created for comparison, you simply need to select **dynamic_class** under the **Category** dropdown menu. 
+To use the dynamic classes created for comparison, you simply need to select **dynamic_class** under the **Category** dropdown menu and start exploring.
 
 <img src="https://imgur.com/1LNULQ5.png" alt="alt text" width="200" height="200">
  
