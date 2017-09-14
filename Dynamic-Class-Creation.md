@@ -31,6 +31,7 @@ This will bring up the dynamic class creation modal. Currently, the number of at
 <img src="https://imgur.com/yQ08DfR.png" alt="alt text" width="364" height="162">
 
 Here, a user has created 2 groups for age, and 3 groups for income, creating a total of 6 classes. 
+
 <img src="https://imgur.com/8NIeweg.png" alt="alt text" width="364" height="162">
 
 You can create a group using the following syntax: **[x, y]**. To create additional groups, you can simply create more brackets, separated by commas: **[x, y], [y, z]**. The words **min** and **max** are hard-coded to represent the minimum and maximum values for the attribute.
