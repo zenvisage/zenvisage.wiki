@@ -17,30 +17,29 @@ Using dynamic class creation, you could divide the groups based on income and ag
 
 and plot to see if there are any differences in their gpa vs. miles/yr chart for the 4 different income and age groups.
 
-Users can also divide the dataset into smaller groups as such.
+You can also divide the dataset into smaller groups as such.
  
 <img src="https://imgur.com/YNYLqBp.png" alt="alt text" width="364" height="280">
 
-In order to create these groups in Zenvisage, the user can do so by clicking on the + button next to the **Category** section.
+To create these groups in Zenvisage, you can do so by clicking on the **+** button next to the **Category** section header.
+
 <img src="https://imgur.com/QmQ0UGg.png" alt="alt text" width="364" height="264">
 
 
-This will bring up the dynamic class creation modal. Currently, the number of attributes are limited to 4, but the users can divide the single attribute into as many subgroups as they wish.
+This will bring up the dynamic class creation modal. Currently, the number of attributes are limited to 4, but you can divide the single attribute into as many subgroups as they wish.
 
 <img src="https://imgur.com/yQ08DfR.png" alt="alt text" width="364" height="162">
 
-
-Here, the user has created 2 groups for age, and 3 groups for income, creating a total of 6 classes. 
+Here, a user has created 2 groups for age, and 3 groups for income, creating a total of 6 classes. 
 <img src="https://imgur.com/8NIeweg.png" alt="alt text" width="364" height="162">
 
-Users can create a group using the following syntax: **[x, y]**. To create additional groups, the user can simply create more brackets, separated by commas: **[x, y], [y, z]**. The words **min** and **max** are hard-coded to represent the minimum and maximum values for the attribute.
+You can create a group using the following syntax: **[x, y]**. To create additional groups, you can simply create more brackets, separated by commas: **[x, y], [y, z]**. The words **min** and **max** are hard-coded to represent the minimum and maximum values for the attribute.
 
-Once you have created the groups, you can click **Category**
+Once you have created the groups, you can click on the **i** icon next to the **Category** section header to see the created classes.
+
 <img src="https://imgur.com/lSvyYa5.png" alt="alt text" width="364" height="293">
 
+To use the dynamic classes created for comparison, you simply need to select **dynamic_class** under the **Category** dropdown menu. 
 
-
-into If you were interested in comparing how the gpa trends are different for people with 
-
-
-to compare the trend across the 4 groups. You can also easily create more classes by changing the classification rules. So you can divide your datasets into groups that you are interested in and compare the patterns among them, and repeat this many more times while refining your classification rules. 
+<img src="https://imgur.com/1LNULQ5.png" alt="alt text" width="200" height="200">
+ 
