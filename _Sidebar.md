@@ -1,5 +1,9 @@
 - Getting Started
-- Installation Guide
-  - Docker installation (Mac)
-  - Docker installation (Ubuntu)
-- test2
+  - [Installation](https://github.com/zenvisage/zenvisage/blob/master/README.md#installation-instructions)
+    - [Docker installation (Mac)](https://github.com/zenvisage/zenvisage/wiki/Docker-Installation-Instruction-for-Mac)
+    - [Docker installation (Ubuntu)](https://github.com/zenvisage/zenvisage/wiki/Docker-Installation-Instruction-for-Ubuntu)
+  - [Uploading new datasets](https://github.com/zenvisage/zenvisage/wiki/Instructions-for-uploading-new-datasets)
+- User Manual
+  - [System Options](https://github.com/zenvisage/zenvisage/wiki/System-settings)
+  - [Dynamic Classes](https://github.com/zenvisage/zenvisage/wiki/Dynamic-Class-Creation)
+  - [ZQL Table](https://github.com/zenvisage/zenvisage/wiki/ZQL)
