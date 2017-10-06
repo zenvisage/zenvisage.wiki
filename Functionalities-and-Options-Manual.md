@@ -33,3 +33,10 @@ The following are display settings for the displayed visualizations:
 - __Reverse y-axis__: Flipping the y-axis of all visualizations. 
 Here is an example showing what these plotting changes look like:
 <br><img src="https://i.imgur.com/u2ld9ss.png"  style="text-align:center; width:300px">
+- Export: You can export each visualization as an image by double-clicking on it. We also support exporting the query result, representative and outlier patterns as csv files through the &#10515; button. Zenvisage offer the following download options : 
+   - Choice of the number of results to download.
+   - Enforcing a minimum similarity threshold of downloaded output.
+   - Option to only export the y data. If unchecked, two data files would be download corresponding to the x and y-axis data. This option should be unchecked if your data has the same x-axis across all visualizations.
+   - Option to include the x and y values of the query pattern as the first row in the downloaded data for future reference.
+   - Option to download all data and their similarity scores. Clustering results download all data by default.
+For the query and outlier results, the csv contains the Category axis in the first column, the similarity score in the second column, and the remaining column is populated with the x or y values, with filenames as <attribute name>.csv. For the cluster downloads, all data are downloaded with the first column as the cluster label (i.e. whether this visualization belongs to cluster #1 or cluster #5), with filename representative_<attribute name>.csv.
