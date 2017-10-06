@@ -10,9 +10,9 @@ In short, Euclidean distance compares the straight-line distance between two vis
 <br><img src="https://upload.wikimedia.org/wikipedia/commons/a/ab/Dynamic_time_warping.png"  style="text-align:center; width:225px">
 
 - __Aggregate__: The aggregation function describes how data is aggregated along the y-axis. We offer sum, average, and a None option for no aggregation (raw data points) along the y-axis.
-- Cluster Size: KMeans clustering is used for identifying representative trends of the whole dataset. This option specifies the number of clusters to be displayed in the representative trends
-- Number of Results: Specifies the number of results to be displayed in the query results panel.
-- Similarity Cutoff: Specifies the minimum similarity score for a visualization to be displayed in the query results panel.
+- __Cluster Size__: KMeans clustering is used for identifying representative trends of the whole dataset. This option specifies the number of clusters to be displayed in the representative trends
+- __Number of Results__: Specifies the number of results to be displayed in the query results panel.
+- __Similarity Cutoff__: Specifies the minimum similarity score for a visualization to be displayed in the query results panel.
 - Data Smoothing:  When your data is noise, the visualization pattern can be overwhelmed by noise, which can lead to bad pattern matching. Smoothing tries to capture important features in the data while lessening the noise. Different methods of smoothing are available through the drop-down, and the magnitude of smoothing can be changed through the slider.
   - Moving Average: Simple box average smoothing, which takes an equally-weighted average of neighbouring points that lie in a specified window. The smoothing constant determines the size of this boxed window.
   - Exponential: A second-order smoothing technique based on a tunable smoothing parameter alpha, which assigns exponentially decreasing weights for data farther away from the window of interest. 
