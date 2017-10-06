@@ -4,6 +4,7 @@
     - [Docker installation (Ubuntu)](https://github.com/zenvisage/zenvisage/wiki/Docker-Installation-Instruction-for-Ubuntu)
   - [Uploading new datasets](https://github.com/zenvisage/zenvisage/wiki/Instructions-for-uploading-new-datasets)
 - User Manual
-  - [System Options](https://github.com/zenvisage/zenvisage/wiki/System-settings)
-  - [Dynamic Classes](https://github.com/zenvisage/zenvisage/wiki/Dynamic-Class-Creation)
-  - [ZQL Table](https://github.com/zenvisage/zenvisage/wiki/ZQL)
+  - [System Overview](https://github.com/zenvisage/zenvisage/wiki/System-Overview)
+  - [Functionalities and Options](https://github.com/zenvisage/zenvisage/wiki/Functionalities-and-Options)
+  - [Dynamic Class Creation](https://github.com/zenvisage/zenvisage/wiki/Dynamic-Class-Creation)
+  - [ZQL Language and Table](https://github.com/zenvisage/zenvisage/wiki/ZQL)
