@@ -20,6 +20,7 @@ We offer several different system options and settings in Zenvisage on the top r
   - Selecting particular objects of interest (e.g. gene="Esrrb")
   - Specifying multiple conditions (e.g. mag>20 AND radius <0.5)
 - Input Equation: This function allows you to specify a query pattern using an equation (e.g. y=sin(0.5*x) )
+
 ![Imgur](https://i.imgur.com/5DjFTjZ.gifv)
 
 - Consider x-range
