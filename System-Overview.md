@@ -1,1 +1,6 @@
 ![Imgur](https://i.imgur.com/KmrzhU5.png)
+The left-hand panel of Zenvisage allows you to select what data attributes to visualize, such as selecting the x,y, category and error attribute. The category axis (also known as the z-axis) specifies what each visualization represents. For example, we might be interested in soldprice of houses (y) as a function of time (x) for all cities. In this case, city is the category axis. 
+
+After selecting the appropriate data attributes to visualize, the overview panel on the bottom right shows the representative and outlier trends of the dataset. The representative trends are obtained through KMeans clustering and the displayed trend is one selected visualization in that cluster. We also show the number of visualizations in the cluster for each representative pattern. An outlier is defined as visualizations that are least similar to each of the representative trends.
+
+You can submit a query through many different methods, including pattern loading, sketching, drag and drop and input equations. The submitted query will be plotted on the querying region on the top panel. The result of the query is shown in the lower central panel with the original visualization plotted in green overlaid on the returned visualization.
