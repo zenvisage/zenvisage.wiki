@@ -2,11 +2,11 @@ ZQL ("zee-quel") is a high-level visual data exploration language that enables u
 
 For example, a user may want to filter out all visualizations with a decreasing trend from a collection, or a user may want to retrieve a collection of visualizations that are most similar to a specific visualization. 
 
-# Switching to ZQL mode:
+# Switching to ZQL mode
 <br><img src="https://imgur.com/UxGqon8.gif"  style="text-align:center; width:500px">
 
 
-# ZQL Syntax:
+# ZQL Syntax
 
 At a high-level, a ZQL query consists of one more more rows, where each row has well-defined columns:  Name, X, Y, Z,, Constraints, and Process. These columns can be 
 grouped into two categories: X, Y, Z,, Constraints columns that define a collection
