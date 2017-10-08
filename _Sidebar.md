@@ -1,5 +1,5 @@
 - Getting Started
-  - [Installation](https://github.com/zenvisage/zenvisage/blob/master/README.md#installation-instructions)
+    - [Manual Installation](https://github.com/zenvisage/zenvisage/blob/master/README.md#installation-instructions)
     - [Docker installation (Mac)](https://github.com/zenvisage/zenvisage/wiki/Docker-Installation-Instruction-for-Mac)
     - [Docker installation (Ubuntu)](https://github.com/zenvisage/zenvisage/wiki/Docker-Installation-Instruction-for-Ubuntu)
   - [Uploading new datasets](https://github.com/zenvisage/zenvisage/wiki/Instructions-for-uploading-new-datasets)
@@ -7,4 +7,4 @@
   - [System Overview](https://github.com/zenvisage/zenvisage/wiki/System-Overview)
   - [Functionalities and Options](https://github.com/zenvisage/zenvisage/wiki/Functionalities-and-Options)
   - [Dynamic Class Creation](https://github.com/zenvisage/zenvisage/wiki/Dynamic-Class-Creation)
-  - [ZQL Language and Table](https://github.com/zenvisage/zenvisage/wiki/Zenvisage-Query-Language-(ZQL))
+  - [Zenvisage Query Language (ZQL)](https://github.com/zenvisage/zenvisage/wiki/Zenvisage-Query-Language-(ZQL))
