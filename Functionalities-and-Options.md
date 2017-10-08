@@ -1,15 +1,15 @@
 ## Querying capabilities
-Zenvisage offers many modalities to express your query, including: 
-- __Sketching__: Sketching a desired pattern as a query.
+Zenvisage offers several mechanisms and options for you to express your query: 
+- __Sketching__: Sketching a desired pattern as a query, and searching for similar visualizations.
 <br><img src="https://imgur.com/e7Jw1Sc.gif"  style="text-align:center; width:500px">
-- __Drag-and-drop__: Dragging and dropping a simmilar visualization from the result or overview panel.
+- __Drag-and-drop__: Dragging and dropping a visualization from the result or overview panel, and searching for similar visualizations.
 <br><img src="https://imgur.com/RP8Qhm5.gif"  style="text-align:center; width:500px">
-- __Pattern Loading__: Loading the x,y data points of the query of interest.
+- __Pattern Loading__: Loading the raw x,y data points depicting a pattern or trend, and searching for matching visualizations.
 <br><img src="https://imgur.com/djlVjNu.gif"  style="text-align:center; width:500px">
 - __Input Equation__: This function allows you to specify a query pattern using an equation, e.g. y=sin(0.5*x).
 <br><img src="https://i.imgur.com/5DjFTjZ.gif"  style="text-align:center; width:500px">
 ## Data Operations
-- __Consider x-range__: Queries will find patterns that happen at similar x ranges. When turned off, the location of the pattern along the x-axis will not affect pattern search. For example, you might be interested in looking for peaks in your time series, independent of whether the peak occurred in September or March. 
+- __Consider x-range__: Queries, by default, find patterns that happen at similar x ranges. When turned off, the location of the pattern along the x-axis will not affect pattern search. For example, you might be interested in looking for peaks in your time series, independent of whether the peak occurred in September or March. 
 - __Filter Constraint__: Specifying a condition used for filtering data used in the system. This is useful if you are interested in a particular subset of the data. All valid operators that could be in a [SQL WHERE clause](https://www.w3schools.com/sql/sql_where.asp) and all data columns (including non-visualized attributes) can be used to specify filter constraints. Other examples include: 
   - Selecting particular objects of interest (e.g. gene="Esrrb")
   - Specifying multiple conditions (e.g. mag>20 AND radius <0.5)
