@@ -85,8 +85,8 @@ Here are some additional examples the depict the kind of queries that can be iss
 
 |**Name**|X|Y|Z|Constraint|Process|
 |:---|:---|:---|:---|:---|:---|
-|f1|x1<-{'year'}|y1<-{'soldprice'}|z1<-'state'.*|state='NY'||
-|f2|x1|y1|z2<-'city'.*||v1,v2<-argmax_{z1}x{z2}[k=3]DEuclidean(f1,f2)|
+|f1|x1<-{'year'}|y1<-{'soldprice'}|z1<-'state'.'NY'|||
+|f2|x1|y1|z2<-'city'.*||v2<-argmax_{z2}[k=3]DEuclidean(f1,f2)|
 |*f3|x1|y1|v2|||
 
 #### Table 6: Find three cities in the state of NY which have its soldprice over year trend very different from the state’s overall trend.
