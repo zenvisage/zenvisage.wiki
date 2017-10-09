@@ -26,7 +26,7 @@ To create these groups in Zenvisage, you can do so by clicking on the **+** butt
 <img src="https://imgur.com/QmQ0UGg.png" alt="alt text" width="364" height="264">
 
 
-This will bring up the dynamic class creation modal. Currently, the number of attributes are limited to 4, but you can divide the single attribute into as many subgroups as they wish.
+This will bring up the dynamic class creation popup. Currently, the number of attributes is limited to 4, but you can divide the single attribute into as many subgroups as they wish.
 
 <img src="https://imgur.com/yQ08DfR.png" alt="alt text" width="364" height="162">
 
