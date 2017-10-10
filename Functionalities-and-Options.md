@@ -9,10 +9,13 @@ Zenvisage offers severalquerying modalities for expressing visual queries:
 - __Input Equation__: This function allows you to specify a query pattern using an equation, e.g. y=sin(0.5*x).
 <br><img src="https://i.imgur.com/5DjFTjZ.gif"  style="text-align:center; width:500px">
 
-## Option for Filtering
+## Option for Filtering and Grouping
 - __Filter Constraint__: Applies filtering on the subset of data (defined by Z, X and Y attributes) used for generating visualizations. All valid operators that could be in a [SQL WHERE clause](https://www.w3schools.com/sql/sql_where.asp) and all data columns (including non-visualized attributes) can be used to specify filter constraints. Other examples include: 
   - Selecting particular objects of interest (e.g. gene="Esrrb")
   - Specifying multiple conditions (e.g. mag>20 AND radius <0.5)
+
+- __Dynamic classes__: Using this option, users can dynamically create new classes (in other words, new attribues), representing subsets of data formed by applying constraints on one or more attributes. These classes can be used as Z axes for generating visualizations. More details on how to create and use dynamic classes in zenvisage can be found [here](https://github.com/zenvisage/zenvisage/wiki/Dynamic-Class-Creation) 
+
 
 ## Options for Matching Visualizations
 - __Similarity__: This option allows you to select a distance metric or measure for matching visualizations.
