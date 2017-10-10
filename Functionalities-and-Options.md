@@ -14,7 +14,7 @@ Zenvisage offers severalquerying modalities for expressing visual queries:
   - Selecting particular objects of interest (e.g. gene="Esrrb")
   - Specifying multiple conditions (e.g. mag>20 AND radius <0.5)
 
-- __Dynamic classes__: Using this option, users can dynamically create new classes (in other words, new attribues), representing subsets of data formed by applying constraints on one or more attributes. These classes can be used as Z axes for generating visualizations. More details on how to create and use dynamic classes in zenvisage can be found [here](https://github.com/zenvisage/zenvisage/wiki/Dynamic-Class-Creation) 
+- __Dynamic classes__: Using this option, users can dynamically create new classes (in other words, new attribues), representing subsets of data formed by applying constraints on one or more existing attributes. These classes can be used as Z axes for generating visualizations. More details on how to create and use dynamic classes in zenvisage can be found [here](https://github.com/zenvisage/zenvisage/wiki/Dynamic-Class-Creation). 
 
 
 ## Options for Matching Visualizations
