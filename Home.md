@@ -5,7 +5,7 @@
 
 In today's "big data" era, everyone has access to massive volumes of data, and are struggling to make sense of, and derive value from such data. The state of the art for non-programmers is to load their data into visualization tools such as Tableau and ProwerBI, and repeatedly generate visualizations until desired ones are identified. **This process of manual examination of large collections of visualizations is painful, tedious, and time-consuming, meaning that the "insight per unit time" is exceedingly low**.
 
-The goal of zenvisage is to fast-forward users to their desired insights by automatically identifying and recommend interesting visualizations. The user can specify at a high level what they are looking for, and the system does the rest.
+The goal of zenvisage is to fast-forward users to their desired insights by automatically identifying and recommending interesting visualizations. The user specifies at a high level what they are looking for, and the system does the rest.
 
 You can try out the latest version of Zenvisage [here](https://zenvisage.cs.illinois.edu/). There is an interactive tutorial that will guide you through the feautures in Zenvisage by pressing on the &#9658; button on the top left corner of the webpage. Please refer to the user manual for additional information on how to use zenvisage:  
 
@@ -18,7 +18,7 @@ You can try out the latest version of Zenvisage [here](https://zenvisage.cs.illi
   - [System Overview](https://github.com/zenvisage/zenvisage/wiki/System-Overview)
   - [Functionalities and Options](https://github.com/zenvisage/zenvisage/wiki/Functionalities-and-Options)
   - [Dynamic Class Creation](https://github.com/zenvisage/zenvisage/wiki/Dynamic-Class-Creation)
-  - [ZQL Language and Table](https://github.com/zenvisage/zenvisage/wiki/ZQL)
+  - [ZQL Query Language (ZQL)](https://github.com/zenvisage/zenvisage/wiki/ZQL)
 - Research papers
   - [VLDB'17 paper](http://data-people.cs.illinois.edu/papers/zenvisage-vldb.pdf)
   - [CIDR'17 paper](http://data-people.cs.illinois.edu/papers/zenvisage-cidr.pdf)
