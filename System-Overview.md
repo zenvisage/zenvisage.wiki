@@ -1,5 +1,5 @@
 ![Imgur](https://i.imgur.com/KmrzhU5.png)
-Zenvisage supports an interactive interface with built-in summarizations, simple intuitive interactions, and several customization options that allow users to effortlessly and intuitively explore and gain insights from their datasets. The interface consists of the following major components: 
+Zenvisage supports an interactive interface with built-in summarizations, simple intuitive interactions, and several customization options that allow users to effortlessly and intuitively explore and gain insights from their datasets. The various components in the interface (as depicted above in the figure) support the following key functionalities:
 
 1. **Loading Datasets and Selecting Attributes:** In the left-hand side panel, users can load their datasets (with the maximum size of 200MB), and select the X, Y, and Category (also called Z) attributes for composing visualizations. The category attribute defines the subsets of data that make different visualizations; in other words, every distinct value of Z attribute creates a separate visualization with the defined X and Y axes. For example, for generating sold-price over year visualizations for each city, we set X as year, Y as sold-price, and category as city.
 
