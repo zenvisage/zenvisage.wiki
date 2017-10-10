@@ -1,5 +1,5 @@
 ## Querying capabilities
-Zenvisage offers severalquerying modalities for expressing visual queries: 
+Zenvisage offers several querying modalities for expressing visual queries: 
 - __Sketching__: Sketching a desired pattern as a query, and searching for similar visualizations.
 <br><img src="https://imgur.com/e7Jw1Sc.gif"  style="text-align:center; width:500px">
 - __Drag-and-drop__: Dragging and dropping a visualization from the result or overview panel, and searching for similar visualizations.
