@@ -1,5 +1,5 @@
 ## Querying capabilities
-Zenvisage offers several mechanisms and options for you to express your query: 
+Zenvisage offers severalquerying modalities for expressing visual queries: 
 - __Sketching__: Sketching a desired pattern as a query, and searching for similar visualizations.
 <br><img src="https://imgur.com/e7Jw1Sc.gif"  style="text-align:center; width:500px">
 - __Drag-and-drop__: Dragging and dropping a visualization from the result or overview panel, and searching for similar visualizations.
@@ -10,17 +10,17 @@ Zenvisage offers several mechanisms and options for you to express your query:
 <br><img src="https://i.imgur.com/5DjFTjZ.gif"  style="text-align:center; width:500px">
 
 ## Option for Filtering
-- __Filter Constraint__: Specifies a condition used for filtering data used in the system. This is useful if you are interested in a particular subset of the data. All valid operators that could be in a [SQL WHERE clause](https://www.w3schools.com/sql/sql_where.asp) and all data columns (including non-visualized attributes) can be used to specify filter constraints. Other examples include: 
+- __Filter Constraint__: Applies filtering on the subset of data (defined by Z, X and Y attributes) used for generating visualizations. All valid operators that could be in a [SQL WHERE clause](https://www.w3schools.com/sql/sql_where.asp) and all data columns (including non-visualized attributes) can be used to specify filter constraints. Other examples include: 
   - Selecting particular objects of interest (e.g. gene="Esrrb")
   - Specifying multiple conditions (e.g. mag>20 AND radius <0.5)
 
 ## Options for Matching Visualizations
 - __Similarity__: This option allows you to select a distance metric or measure for matching visualizations.
     - __Euclidean__ (default):  Computes point-to-point distance between two visualizations using L2-norm.
-    - __Segmentation__:  Smooths the visualization using one or more disjoint line-segments, and calculates the distance between the line-segments of the two visualizations. It is more robust to noise.
+    - __Segmentation__:  Smooths the visualization using one or more disjoint line-segments, and calculates the distance between the line-segments across the two visualizations. It is more robust to noise.
     - __DTW__:  Allows many-to-one point comparisons across the two visualizations; in other words, it aligns the points across two trends by warping the time axis iteratively until an optimal match (depicted in the figure below). It is good for matching two visualizations by their overall shape, instead of doing point-to-point comparisons along the x-axis.
 <br><img src="https://upload.wikimedia.org/wikipedia/commons/a/ab/Dynamic_time_warping.png"  style="text-align:center; width:225px">
-    - __MVIP__: Calculates distance between only the visually important points (e.g., maximas and minimas) in the two visualizations. Visually important points represent the global or coarse trends of two visualizations. MVIP, like Segmentation, is more robust to noise as compared as compared to Euclidean, as well as helps in matching visualizations by their overall shape like DTW. However, MVIP is much faster than both Segmentation and DTW.
+    - __MVIP__: Calculates the distance between only the visually important points (e.g., maximas and minimas) in the two visualizations. Visually important points represent the global or coarse trends of two visualizations. MVIP, like Segmentation, is more robust to noise as compared as compared to Euclidean, as well as helps in matching visualizations by their overall shape like DTW. However, MVIP is much faster than both Segmentation and DTW.
 
 In addition to selecting one of distance measures, users can also use __Consider x-range__ to tell whether they want to consider x-range while matching.
 
