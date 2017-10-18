@@ -12,4 +12,6 @@ After csv file selection, Zenvisage will automatically parse data attributes fro
 
 A popup will show up after uploading the dataset is loaded successfully. To load a dataset for exploration, select the dataset under the dropdown menu in the Dataset panel.
 
+
+The following images summarize dataset upload steps. 
 ![](https://github.com/zenvisage/zenvisage/blob/v2.0/src/main/webapp/css/zenvisage_fileupload.png)
