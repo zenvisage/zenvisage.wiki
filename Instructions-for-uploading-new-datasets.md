@@ -1,6 +1,6 @@
 To upload a new dataset into Zenvisage,  click on the "+" button on the left-hand panel on the Zenvisage webapp.
 
-** Select csv file **
+## Select csv file **
 
 Click on the "Choose dataset file" button to select a csv file. Note that all csv files loaded to Zenvisage must have data attribute names as the header of the file. Next, type in the name of the dataset and click "upload". 
 
