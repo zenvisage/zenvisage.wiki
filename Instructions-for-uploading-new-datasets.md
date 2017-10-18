@@ -12,4 +12,4 @@ After csv file selection, Zenvisage will automatically parse data attributes fro
 
 A popup will show up after uploading the dataset is loaded successfully. To load a dataset for exploration, select the dataset under the dropdown menu in the Dataset panel.
 
-<img src="https://i.imgur.com/bnFbfcy.png" width="400">
+![](zenvisage/src/main/webapp/css/zenvisage_fileupload.png)
