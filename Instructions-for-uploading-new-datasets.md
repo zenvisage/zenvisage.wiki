@@ -14,4 +14,4 @@ A popup will show up after uploading the dataset is loaded successfully. To load
 
 
 The following images summarize dataset upload steps. 
-![](https://github.com/zenvisage/zenvisage/blob/v2.0/src/main/webapp/css/zenvisage_fileupload.png)
+<img src="https://imgur.com/a/gf16f"  style="text-align:center; width:500px">
