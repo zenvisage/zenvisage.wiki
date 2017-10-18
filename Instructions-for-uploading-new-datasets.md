@@ -8,12 +8,19 @@ Click on the "Choose dataset file" button to select a csv file. Note that all cs
 
 ## Select data attribute properties 
 
-After csv file selection, Zenvisage will automatically parse data attributes from the header information of the csv. Axis and data types of each attribute will be auto selected, but users can override with their configurations. To override, simply select or deselect checkboxes to include or discard certain attributes from an axis. Similarly, selecting data types of "int", "float", or "string" from the dropdown will specify how Zenvisage should parse the data. Click "submit" when finished. 
+After csv file selection, Zenvisage will automatically parse data from the csv to detect axis and data type information for each attribute in the header. 
+
+The first configuration parameter is the axis. The default selection for all X, Y, Z axis is "auto select" which selects  "int" and "float" attributes that were detected for the X and Y axis, and "string" attributes for the Z axis. The "select all" checkbox for each axis selects all attributes to be included in that axis. Deselecting "select all" will uncheck all boxes. The "auto select" and "select all" attributes are useful when there are too many attributes to handle. 
+At any point, the user may select individual attributes to be included in a particular axis so the user has total control over axis assignment. For example, if the user wants to select only 1 attribute for an axis, the easiest approach would be to toggle "select all" twice to clear the check boxes, and then find the attribute and select it manually. 
+
+The second configuration parameter is the data type. For each attribute, data types of "int", "float", or "string" from the dropdown will specify how Zenvisage should parse data in each attribute. The types are initialized as data types that are detected by Zenvisage.  
+
+Click "submit" when finished. 
+
 <img src="https://i.imgur.com/RpD0jl8.png"  style="text-align:center; width:200px">
+
 ## View the uploaded dataset 
 
-A popup will show up after uploading the dataset is loaded successfully. To explore the new dataset, select the dataset under the dropdown menu in the Dataset panel.
+A popup will show up after the dataset has been loaded successfully. To explore the new dataset, select the dataset under the dropdown menu in the Dataset panel.
 
-
-The following images summarize dataset upload steps. 
 
