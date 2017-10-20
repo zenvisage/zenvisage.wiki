@@ -38,4 +38,4 @@ Click "submit" when finished.
 
 A popup will show up after the dataset has been loaded successfully. To explore the new dataset, select the dataset under the dropdown menu in the "Dataset" panel.
 
-<img src="https://i.imgur.com/bhZhmRy.png"  style="text-align:center; width:200px">
+<img src="https://i.imgur.com/QkDmFLE.png"  style="text-align:center; width:200px">
