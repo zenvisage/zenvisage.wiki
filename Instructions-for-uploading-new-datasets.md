@@ -32,7 +32,7 @@ The second configuration parameter is the data type. For each attribute, data ty
 
 Click "submit" when finished. 
 
-<img src="https://i.imgur.com/RpD0jl8.png"  style="text-align:center; width:200px">
+<img src="https://i.imgur.com/5VlwZyG.png"  style="text-align:center; width:200px">
 
 ## View the uploaded dataset 
 
