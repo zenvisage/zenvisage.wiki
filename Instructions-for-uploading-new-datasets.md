@@ -1,5 +1,7 @@
 To upload a new dataset into Zenvisage,  click on the "+" button on the left-hand "Dataset" panel.
 
+<img src="https://i.imgur.com/SEC18Vd.png"  style="text-align:center; width:200px;  border: 5px solid black;">
+
 ## Data file requirements
 The data file should be in comma-separated format. Each row in the data file consists of x, y, and z values associated with a record, entry or observation in the dataset. In our example, we have a weather dataset which consists of measurements of temperature as a function of time measured in months for each city. Each row in our data file contains one measurement for a city. You can see examples of data and schema files inside the [data directory](https://github.com/zenvisage/zenvisage/tree/master/data). Note that the data file should not contain missing data or NaN values. Dates should be formatted as separate year, month, and dayofyear columns as shown below, since the x-axis doesn't currently support non-numeric values.
 ```
@@ -16,7 +18,7 @@ CHICAGO,12,353,1995,32.7
 
 Click on the "Choose dataset file" button to select a csv file. Next, type in the name of the dataset and click "upload". 
 
-<img src="https://i.imgur.com/fqptp0F.png"  style="text-align:center; width:200px">
+<img src="https://i.imgur.com/fqptp0F.png"  style="text-align:center; width:200px;">
 
 ## Select data attribute properties 
 
@@ -36,4 +38,4 @@ Click "submit" when finished.
 
 A popup will show up after the dataset has been loaded successfully. To explore the new dataset, select the dataset under the dropdown menu in the "Dataset" panel.
 
-
+<img src="https://i.imgur.com/bhZhmRy.png"  style="text-align:center; width:200px">
