@@ -16,9 +16,9 @@ CHICAGO,12,353,1995,32.7
 ```
 ## Select csv file
 
-Click on the "Choose dataset file" button to select a csv file. Next, type in the name of the dataset and click "upload". 
+Click on the "Choose dataset file" button to select a csv file. Next, type in the name of the dataset and click "Upload". 
 
-<img src="https://i.imgur.com/fqptp0F.png"  style="text-align:center; width:200px;">
+<img src="https://i.imgur.com/mjDz6us.png"  style="text-align:center; width:200px">
 
 ## Select data attribute properties 
 
@@ -32,7 +32,7 @@ The second configuration parameter is the data type. For each attribute, data ty
 
 Click "submit" when finished. 
 
-<img src="https://i.imgur.com/5VlwZyG.png"  style="text-align:center; width:200px">
+<img src="https://i.imgur.com/vjH5Lau.png"  style="text-align:center; width:200px;">
 
 ## View the uploaded dataset 
 
