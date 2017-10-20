@@ -1,6 +1,6 @@
 To upload a new dataset into Zenvisage,  click on the "+" button on the left-hand "Dataset" panel.
 
-<img src="https://i.imgur.com/SEC18Vd.png"  style="text-align:center; width:200px;  border: 5px solid black;">
+<img src="https://i.imgur.com/l4Uo5Sf.png"  style="text-align:center; width:200px;  border: 5px solid black;">
 
 ## Data file requirements
 The data file should be in comma-separated format. Each row in the data file consists of x, y, and z values associated with a record, entry or observation in the dataset. In our example, we have a weather dataset which consists of measurements of temperature as a function of time measured in months for each city. Each row in our data file contains one measurement for a city. You can see examples of data and schema files inside the [data directory](https://github.com/zenvisage/zenvisage/tree/master/data). Note that the data file should not contain missing data or NaN values. Dates should be formatted as separate year, month, and dayofyear columns as shown below, since the x-axis doesn't currently support non-numeric values.
