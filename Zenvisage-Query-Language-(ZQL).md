@@ -2,7 +2,7 @@ ZQL ("zee-quel") is a high-level visual data exploration language that enables u
 
 For example, a user may want to filter out all visualizations with a decreasing trend from a collection, or a user may want to retrieve a collection of visualizations that are most similar to a specific visualization. 
 
-# Switching to ZQL mode
+To switch to ZQL, click on the button ZQL table: 
 <br><img src="https://imgur.com/UxGqon8.gif"  style="text-align:center; width:500px">
 
 
