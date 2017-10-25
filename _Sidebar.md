@@ -5,7 +5,7 @@
   - [Uploading new datasets](https://github.com/zenvisage/zenvisage/wiki/Instructions-for-uploading-new-datasets)
 - User Manual
   - [System Overview](https://github.com/zenvisage/zenvisage/wiki/System-Overview)
-  - [Authentification](https://github.com/zenvisage/zenvisage/wiki/Authentification)
+  - [Authentication](https://github.com/zenvisage/zenvisage/wiki/Authentication)
   - [Functionalities and Options](https://github.com/zenvisage/zenvisage/wiki/Functionalities-and-Options)
   - [Dynamic Class Creation](https://github.com/zenvisage/zenvisage/wiki/Dynamic-Class-Creation)
   - [Zenvisage Query Language (ZQL)](https://github.com/zenvisage/zenvisage/wiki/Zenvisage-Query-Language-(ZQL))
