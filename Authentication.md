@@ -13,6 +13,8 @@ If users upload their datasets with successful login status, all datasets would 
 ![Img](https://imgur.com/qaZMkHJ.png)
 ![Img](https://imgur.com/PSCax2c.png)
 
+***
+
 Users can sign out using the sign out button or login status would last at most two hours. However, in order to access the private dataset, users are required to sign into their account. The screenshot below shows users don't have access to the "private dataset" anymore after they sign out. 
 
 ![Img](https://imgur.com/F2VOMV7.png)
