@@ -18,6 +18,6 @@ Datasets uploaded after signing in are associated with users credentials, and re
 ***
 
 ### Sign out
-Users are automatically logged out after two hours of their signing-in. They can also sign-out themselves by clicking on sign out button on the left sidebar. However, in order to access their previously uploaded datasets, users are required to be logged-in. The screenshot below shows users don't have access to the "private dataset" after they sign out. 
+Users are automatically logged out after two hours of their signing-in. They can also sign-out themselves by clicking on the sign out button on the left sidebar. However, in order to access their previously uploaded datasets, users are required to be logged-in. The screenshot below shows users don't have access to the "private dataset" after they sign out. 
 
 ![Img](https://imgur.com/F2VOMV7.png)
