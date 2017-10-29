@@ -1,6 +1,6 @@
 To upload a new dataset into Zenvisage,  click on the "+" button on the left-hand "Dataset" panel.
 
-<img src="https://i.imgur.com/3QV80K5.png"  style="text-align:center; width:200px;  border: 5px solid black;">
+<img src="https://i.imgur.com/3QV80K5.png" text-align= "center" width="400" style="text-align:center;  border: 5px solid black;">
 
 ## Data file requirements
 The data file should be in comma-separated value (CSV) format.
