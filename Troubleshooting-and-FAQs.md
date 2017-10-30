@@ -14,3 +14,11 @@ You should try restarting Zenvisage. If this problem persists, please restart Po
 __4. Can other users see my uploaded datasets?__
 
 If you have uploaded your dataset after signing-in, then other users can't see it. On the other hand, if you had uploaded your dataset without signing-in, then your dataset is considered public, and other users can see it.
+
+__4. When I try to upload my dataset, it fails?__
+
+There could be various reasons for data upload failing:
+- Dataset size is more than 200 MB.
+- Dataset has missing values.
+- There is dataset already uploaded in zenvisage with same name. Try changing the name.
+- Data types auto-selected by zenvisage, or provided by the user is incorrect. Try uploading your dataset again, and correct the data-types in the window that is displayed after you submit.
