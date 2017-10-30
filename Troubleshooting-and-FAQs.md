@@ -11,9 +11,8 @@ __3. After performing several actions, I'm getting the error "org.postgresql.uti
 You should try restarting Zenvisage. If this problem persists, please restart Postgres using the command:
 ```sudo /etc/init.d/postgresql restart```
 
-__4. Can other users see my uploaded datasets?__
-
-If you have uploaded your dataset after signing-in, then other users can't see it. On the other hand, if you had uploaded your dataset without signing-in, then your dataset is considered public, and other users can see it.
+__4. Can other users see my uploaded datasets.__
+No, the other users can't see your uploaded datasets.
 
 __5. When I try to upload my dataset, it fails. What could be the reason?__
 
