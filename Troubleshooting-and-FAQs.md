@@ -20,5 +20,5 @@ __4. When I try to upload my dataset, it fails?__
 There could be various reasons for data upload failing:
 - Dataset size is more than 200 MB.
 - Dataset has missing values.
-- There is dataset already uploaded in zenvisage with same name. Try changing the name.
+- There is a dataset already uploaded in zenvisage with same name. Try changing the name.
 - Data types auto-selected by zenvisage, or provided by the user is incorrect. Try uploading your dataset again, and correct the data-types in the window that is displayed after you submit.
