@@ -7,7 +7,7 @@ In today's "big data" era, everyone has access to massive volumes of data, and a
 
 The goal of zenvisage is to fast-forward users to their desired insights by automatically identifying and recommending interesting visualizations. The user specifies at a high level what they are looking for, and the system does the rest.
 
-You can try out the latest version of Zenvisage [here](zenvisage.cs.illinois.edu). By pressing on the &#9658; button on the top left corner of the webpage, you can access the interactive tutorial that will guide you through the features in Zenvisage. Please refer to the user manual for additional information on how to use zenvisage:  
+You can try out the latest version of Zenvisage [here](http://zenvisage.cs.illinois.edu). By pressing on the &#9658; button on the top left corner of the webpage, you can access the interactive tutorial that will guide you through the features in Zenvisage. Please refer to the user manual for additional information on how to use zenvisage:  
 
 - Getting Started
     - [Manual Installation](https://github.com/zenvisage/zenvisage/blob/master/README.md#installation-instructions)
