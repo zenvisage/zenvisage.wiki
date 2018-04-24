@@ -19,7 +19,7 @@ CHICAGO,12,353,1995,32.7
 ```
 ## Select CSV file
 
-Click on the "Choose dataset file" button to select a CSV file. Next, type in the name of the dataset and click "Upload". 
+Click on the "Choose dataset file" button to select a CSV file. Next, type in the name of the dataset and click "Upload". Note that the dataset name can not contain any special character(e.g. "-", ".") that makes an invalid Postgres dataset name. 
 
 <img src="https://i.imgur.com/mjDz6us.png"  style="text-align:center; width:200px">
 
