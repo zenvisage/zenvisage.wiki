@@ -3,8 +3,7 @@ This is a customizable configuration file for the Zenvisage system. It's consume
 
 # Description of Each Parameter
 ## username
-Username of the postgres database used for Zenvisage.
-
+* Username of the postgres database used for Zenvisage.
 ## password
 Password of the postgres database.
 ## postgresport
