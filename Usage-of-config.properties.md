@@ -1,9 +1,11 @@
 # General Instruction
-This is a customizable configuration file for the Zenvisage system. It's consumed in the runtime so users do not need to rebuild the system in order the change to take effect.
+This is a customizable configuration file for the Zenvisage system. It's consumed in the runtime so users do not need to rebuild the system in order the change to take effect.<br>
+The location of this file is: src/main/resources/config.properties.
 
 # Description of Each Parameter
 ## username
-* Username of the postgres database used for Zenvisage.
+* Username of the postgres database used for Zenvisage. **This is a required field**.
+* Example: "username".
 ## password
 * Password of the postgres database.
 ## postgresport
@@ -14,14 +16,20 @@ This is a customizable configuration file for the Zenvisage system. It's consume
 * The postgres table name defined to store the metatable. A metatable will hold the summary of each column of each table. This can be taken advantage in the later visualization. Details can be seen in the postgres. 
 ## metafilelocation
 * The postgres table name defined to store the file location of each data file. Details can be seen in the postgres. 
+
 ## logger
 * A boolean value to indicate whether to enable the logger or not. This log is used by the front-end to show the stages of visualization.
+* Default setting: false. The logger is disabled.
 ## querieslog
 * A boolean value to indicate whether to enable the querieslog or not. This log is used by the back-end to record the ZQL queries.
+* Default setting: false. The querieslog is disabled.
 ## loginavailable
 * A boolean value to indicate whether to enable user login or not.
+* Default setting: false. Login is disabled.
 ## default_uname
 * Default username for Zenvisage users.
+* Default setting: "". Nothing will happen.
 ## default_pass
 * Default password for Zenvisage users.
+* Default setting: "". Nothing will happen.
  
