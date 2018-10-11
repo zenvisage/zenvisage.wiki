@@ -4,7 +4,7 @@ The location of this file is: src/main/resources/config.properties.
 
 # Description of Each Parameter
 ## username
-* Username of the postgres database used for Zenvisage. **This is a required field**.
+* Username of the postgres database used for Zenvisage. This is a **required** field.
 * Example: "username".
 ## password
 * Password of the postgres database.
