@@ -20,6 +20,7 @@ Check Docker daemon is running (in ubuntu):
      
 TO BUILD codebase:
      Switch to the directory containing the Dockerfile: 
+
           cd zenvisage
           docker build -t zenvisage .
 
