@@ -19,8 +19,8 @@ Check Docker daemon is running (in ubuntu):
      sudo service docker status
      
 TO BUILD codebase:
-     Make sure Dockerfile is in the same folder:
-    
+     Switch to the directory containing the Dockerfile: 
+          cd zenvisage
           docker build -t zenvisage .
 
 This builds the stable release of zenvisage on the main branch in Github.
