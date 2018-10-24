@@ -3,7 +3,7 @@
 <!-- <img src="http://zenvisage.github.io/images/zenvisage01cropped.png" width="300" style="align:center"> -->
 ![Imgur](https://i.imgur.com/H6N2xRk.png)
 
-In today's "big data" era, everyone has access to massive volumes of data, and are struggling to make sense of, and derive value from such data. The state of the art for non-programmers is to load their data into visualization tools such as Tableau and ProwerBI, and repeatedly generate visualizations until desired ones are identified. **This process of manual examination of large collections of visualizations is painful, tedious, and time-consuming, meaning that the "insight per unit time" is exceedingly low**.
+In today's "big data" era, everyone has access to massive volumes of data, and are struggling to make sense of, and derive value from such data. The state of the art for non-programmers is to load their data into visualization tools such as Tableau and PowerBI, and repeatedly generate visualizations until desired ones are identified. **This process of manual examination of large collections of visualizations is painful, tedious, and time-consuming, meaning that the "insight per unit time" is exceedingly low**.
 
 The goal of zenvisage is to fast-forward users to their desired insights by automatically identifying and recommending interesting visualizations. The user specifies at a high level what they are looking for, and the system does the rest.
 
