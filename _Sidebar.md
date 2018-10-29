@@ -1,7 +1,6 @@
 - Getting Started
     - [Manual Installation](https://github.com/zenvisage/zenvisage/blob/master/README.md#installation-instructions)
-    - [Docker installation (Mac)](https://github.com/zenvisage/zenvisage/wiki/Docker-Installation-Instruction-for-Mac)
-    - [Docker installation (Ubuntu)](https://github.com/zenvisage/zenvisage/wiki/Docker-Installation-Instruction-for-Ubuntu)
+    - [Docker Installation](https://github.com/zenvisage/zenvisage/wiki/Docker-Installation-Instructions)
   - [Uploading new datasets](https://github.com/zenvisage/zenvisage/wiki/Instructions-for-uploading-new-datasets)
 - User Manual
   - [System Overview](https://github.com/zenvisage/zenvisage/wiki/System-Overview)
