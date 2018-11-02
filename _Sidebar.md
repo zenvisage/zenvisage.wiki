@@ -9,4 +9,5 @@
   - [Dynamic Class Creation](https://github.com/zenvisage/zenvisage/wiki/Dynamic-Class-Creation)
   - [Zenvisage Query Language (ZQL)](https://github.com/zenvisage/zenvisage/wiki/Zenvisage-Query-Language-(ZQL))
   - [Usage of config.properties](https://github.com/zenvisage/zenvisage/wiki/Usage-of-config.properties)
+  - [Similarity Search Details](https://github.com/zenvisage/zenvisage/wiki/Similarity-Search-Details)
 - [Troubleshooting and FAQ](https://github.com/zenvisage/zenvisage/wiki/Troubleshooting-and-FAQs)
