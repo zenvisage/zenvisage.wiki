@@ -27,11 +27,19 @@ Aggregation function is applied to y-axis at this step. Filter Constraint is als
 
 # Step 5 : Normalization
 * The default method is linear normalization. Normalize the interpolated y-value.
-* Example: `y[i] = (y[i] - min(y)) / (max(y) - min(y)) * 100;`
+* Example: `y[i] = (y[i] - min(y)) / (max(y) - min(y)) * 100`
 * [Code](https://github.com/zenvisage/zenvisage/blob/v3.0/src/main/java/edu/uiuc/zenvisage/service/utility/LinearNormalization.java#L12)
 
 # Step 6 : Score by Distance
-* Params: Similarity, Number of Results, Similarity Cutoff
-* Example: 
+* Params: Similarity
+* Calculate score for each category using similarity metric and sort the scores. The score is the distance between the vector of interpolated y-value of sketch pad and that of data.
+* Example: `The vector of interpolated y-value of sketch pad is [y_1, ... y_100], and for the data it's [z_1, ... z_100]. Then the score is the distance between the two vectors`
 * [Code](https://github.com/zenvisage/zenvisage/blob/v3.0/src/main/java/edu/uiuc/zenvisage/service/Similarity.java#L69)
 
+# Step 7 : Create Chart Output
+* Params: Number of Results, Similarity Cutoff
+* Create chart output for those whose score is higher than the output. And the number of charts should be smaller than the number of results.
+* [Code](https://github.com/zenvisage/zenvisage/blob/v3.0/src/main/java/edu/uiuc/zenvisage/model/ChartOutputUtil.java#L80)
+
+# Aside
+* The creation for representative and outlier graphs is the same, except that it uses K-means to find clusters of the data grouped by the category. Representative graphs find those trends that have the highest number of similar trends. And outlier graphs find those trends that are furthest away from the centers of clusters.
