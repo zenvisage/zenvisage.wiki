@@ -11,3 +11,4 @@
   - [Usage of config.properties](https://github.com/zenvisage/zenvisage/wiki/Usage-of-config.properties)
   - [Data Processing Details](https://github.com/zenvisage/zenvisage/wiki/Data-Processing-Details)
 - [Troubleshooting and FAQ](https://github.com/zenvisage/zenvisage/wiki/Troubleshooting-and-FAQs)
+- [Testing Instructions](https://github.com/zenvisage/zenvisage/wiki/Testing-in-Zenvisage)
