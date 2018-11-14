@@ -21,7 +21,7 @@ This wiki page describes the detail of how similarity search is performed on the
 
 
 # Step 4 : Interpolation to Ensure Pattern & Viz Data Equal-Length
-* Code: [DataReformation::getInterpolatedData](https://github.com/zenvisage/zenvisage/blob/v3.0/src/main/java/edu/uiuc/zenvisage/service/utility/DataReformation.java#L61)
+* Code: [DataReformation::getInterpolatedData](https://github.com/zenvisage/zenvisage/blob/v3.0/src/main/java/edu/uiuc/zenvisage/service/utility/DataReformation.java#L90)
 
 * Params: Sketch Pad, Input Equation
 * Since the pattern query often consists of only a discrete set of points that may be different from the number of datapoints in the actual data, we need to interpolate the values in the pattern query in order to perform the distrance computation (which requires input vectors with equal length). The data interpolation is done for pattern queries and sketched data, the input equation draws the sketch pad programmatically.
