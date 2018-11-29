@@ -13,6 +13,7 @@ For example, the following sample dataset contains personal information consisti
 |...|...|...|...|...|       
 
 Using dynamic class creation, you could divide the groups based on income and age.
+
 <img src="https://imgur.com/HFr5nca.png" alt="alt text" width="347" height="292">
 
 and plot to see if there are any differences in their gpa vs. miles/yr chart for the 4 different income and age groups.
@@ -23,24 +24,22 @@ You can also divide the dataset into smaller groups as such.
 
 To create these groups in Zenvisage, you can do so by clicking on the **+** button next to the **Category** section header.
 
-<img src="https://imgur.com/QmQ0UGg.png" alt="alt text" width="364" height="264">
-
+<img src="https://imgur.com/MRm08E3.png" alt="alt text" width="364" height="264">
 
 This will bring up the dynamic class creation popup. Currently, the number of attributes is limited to 4, but you can divide the single attribute into as many subgroups as they wish.
 
-<img src="https://imgur.com/yQ08DfR.png" alt="alt text" width="364" height="162">
-
-Here, a user has created 2 groups for age, and 3 groups for income, creating a total of 6 classes. 
-
-<img src="https://imgur.com/8NIeweg.png" alt="alt text" width="364" height="162">
+<img src="https://imgur.com/79KTWq2.png" alt="alt text" width="364" height="268">
 
 You can create a group using the following syntax: **[x, y]**. To create additional groups, you can simply create more brackets, separated by commas: **[x, y], [y, z]**. The words **min** and **max** are hard-coded to represent the minimum and maximum values for the attribute.
 
-Once you have created the groups, you can click on the **i** icon next to the **Category** section header to see the created classes.
+You can click on the **Create classes** button to create classed see the created classes. The classes will be shown in the same modal. Here, a user has created 2 groups for month, and 2 groups for year, creating a total of 4 classes. 
 
-<img src="https://imgur.com/lSvyYa5.png" alt="alt text" width="364" height="293">
+<img src="https://imgur.com/Z1xomMD.png" alt="alt text" width="364" height="382">
 
-To use the dynamic classes created for comparison, you simply need to select **dynamic_class** under the **Category** dropdown menu and start exploring.
+You can rename a class by editing its name and clicking the **rename** button next to it. You can also delete a class by clicking the **x** button in its row.
 
-<img src="https://imgur.com/1LNULQ5.png" alt="alt text" width="200" height="200">
- 
+To use the dynamic classes created for comparison, you simply click **Load Dynamic Class** button. The **Category** dropdown menu will be selecting **dynamic_class** and the results will be shown in the **Results** section. After dynamic classes are created, **dynamic_class** will be an option in the **Category** dropdown menu and you can select it whenever you like.
+
+<img src="https://imgur.com/66cuKRq.png" alt="alt text" width="490" height="200">
+
+Here, a user has renamed class 2 to classA, and deleted class 3.
