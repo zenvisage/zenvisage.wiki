@@ -15,3 +15,55 @@ You need to start the Zenvisage server (by running `run.sh` to setup Zenvisage o
 To run the JUnit tests, you can execute the script, which runs the tests using `maven`:
 
 ```sh scripts/run-test.sh```
+
+Backend Tests that run on Travis include: 
+
+1. GraphExecutionTests
+ * TestBasicQueryExecution
+ * TestBasicQueryAllZExecution
+ * TestSketchQueryExecution
+ * TestAdvancedSketchQueryExecution
+ * TestExpertSketchQueryExeuction
+ * TestScatterQueryExecution
+ * TestAggregateScatterQueryExecution
+ * TestAdvancedScatterQueryExecution
+ * TestIncreasingQueryExecution
+ * TestCrossProductProcessQueryExecution
+ * TextNewCrossProductExecution
+ * TestOnevsManyQueryExecution
+ * TestPairwiseProcessQueryExecution
+ * TestXYProcessQueryExecution
+ * TestXYConstraintProcessQueryExecution
+2. ZQLTableToGraphTest
+ * TestBasicQuery
+ * testQueryWithProcess
+3. ClassCreationTest
+ * TestInputParsing
+4. ZQLParserTest
+ * testAxis
+ * testParseScript
+5. NormalizationTest
+ * testLinearNormalization
+6. InterpolationTest
+ * testInterpolation
+7. ZQLtoSQLTest
+ * testZQLParser
+8. SmoothingTest
+ * testMovingAverage
+ * testExponential
+ * testLeoss
+ * testGaussian
+ * testZeroCoefficient
+9. DistanceTest
+ * testEuclidean
+ * testDTW
+ * testSegmentation
+ * testMVIP
+ * testSameVector
+ * testInequalLength
+10. ChartOutputTest
+ * testNormDist
+11. SQLQueryExecutorTest
+ * connectionTest
+ * simpleTableTest
+ * tablelistTest
