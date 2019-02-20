@@ -42,3 +42,14 @@ Click "Submit" when finished.
 A popup will show up after the dataset has been loaded successfully. To explore the new dataset, select the dataset under the dropdown menu in the "Dataset" panel.
 
 <img src="https://i.imgur.com/QkDmFLE.png"  style="text-align:center; width:200px">
+
+## Upload dataset by script
+
+You can also upload your dataset by script as long as it meets the **data file requirements** above, by sending a post request to zv/datasetUpload. An example of Python script is shown below:
+```
+import requests
+url = 'http://localhost:8080/zv/datasetUpload'
+files = {'file': open('real_estate_tutorial.csv', 'rb')}
+r = requests.post(url, files=files, data={'datasetName': 'xxx'})
+print(r.text)
+```
