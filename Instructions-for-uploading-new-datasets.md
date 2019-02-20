@@ -43,9 +43,9 @@ A popup will show up after the dataset has been loaded successfully. To explore 
 
 <img src="https://i.imgur.com/QkDmFLE.png"  style="text-align:center; width:200px">
 
-## Upload dataset by script
+## Programmatic Dataset Upload
 
-You can also upload your dataset by script as long as it meets the **data file requirements** above, by sending a post request to zv/datasetUpload. An example of Python script is shown below:
+To integrate your existing data storage system with Zenvisage, you can also upload your dataset programmatically through a custom script as long as it meets the **data file requirements** above. This could be done by sending a `POST` request to `zv/datasetUpload` after you have started an active Zenvisage running. An example of Python script is shown below:
 ```
 import requests
 url = 'http://localhost:8080/zv/datasetUpload'
@@ -53,4 +53,4 @@ files = {'file': open('real_estate_tutorial.csv', 'rb')}
 r = requests.post(url, files=files, data={'datasetName': 'xxx'})
 print(r.text)
 ```
-After refreshing the page, you will see the dataset in the Dataset dropdown menu.
+After refreshing the webpage, you will see the newly-uploaded dataset in the Dataset dropdown menu.
