@@ -50,7 +50,9 @@ To integrate your existing data storage system with Zenvisage, you can also uplo
 import requests
 url = 'http://localhost:8080/zv/datasetUpload'
 files = {'file': open('real_estate_tutorial.csv', 'rb')}
-r = requests.post(url, files=files, data={'datasetName': 'xxx'})
+r = requests.post(url, files=files, data={'datasetName': 'xxx', 'overwrite': 'false'})
 print(r.text)
 ```
+You can specify whether you want to overwrite if there exists a table with the same dataset name. The default setting is overwrite = true. If overwrite is set to false, then the data in the file will be append to the table.
+
 After refreshing the webpage, you will see the newly-uploaded dataset in the Dataset dropdown menu.
